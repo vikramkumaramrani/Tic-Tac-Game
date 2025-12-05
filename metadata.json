@@ -1,0 +1,5 @@
+{
+  "name": "Tic-Tac-Toe",
+  "description": "A classic, clean, and responsive two-player Tic-Tac-Toe game with winning line highlights and game status indicators.",
+  "requestFramePermissions": []
+}
